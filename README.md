@@ -154,17 +154,6 @@ Diuji pada Python 3.12 dengan Bokeh 3.10.2 (Chromium).
 
 ---
 
-## 👥 Tim
-
-| Nama | NIM |
-|---|---|
-| Roji Ihsan Azmi | 103012330225 |
-| Irham Muhammad Hamzah | 103012330077 |
-| Duta Murtadha | 103012300368 |
-| Taura Muhammad Sanubari | 103012330280 |
-
----
-
 ## 📄 Catatan
 
 Proyek ini dibuat untuk keperluan akademik (tugas mata kuliah Visualisasi Data). Seluruh data yang digunakan adalah **data sintetik** dan tidak merepresentasikan kondisi gudang sebenarnya.
