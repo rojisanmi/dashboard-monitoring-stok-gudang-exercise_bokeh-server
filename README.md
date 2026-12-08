@@ -9,7 +9,7 @@ Aplikasi web interaktif untuk memantau **stok harian 3 gudang dan 10 produk sela
 
 > **Studi Kasus 3 — Mata kuliah Visualisasi Data (CAK4XBB3)**, Program Studi S1 Informatika, Fakultas Informatika, Telkom University.
 
-![Tampilan dashboard](screenshots/dashboard.png)
+![Tampilan dashboard](dashboard.png)
 
 🎬 **Video demo:** _(tambahkan tautan rekaman demo di sini)_
 
@@ -34,8 +34,8 @@ Aplikasi web interaktif untuk memantau **stok harian 3 gudang dan 10 produk sela
 
 <table>
   <tr>
-    <td width="50%"><img src="screenshots/filter-surabaya.png" alt="Filter Gudang Surabaya"/><br/><sub>Filter gudang dan produk lain: 4 dari 6 produk perlu restock</sub></td>
-    <td width="50%"><img src="screenshots/hover-tooltip.png" alt="Hover tooltip"/><br/><sub>Hover tooltip pada line chart, lengkap dengan garis batas minimum</sub></td>
+    <td width="50%"><img src="filter-surabaya.png" alt="Filter Gudang Surabaya"/><br/><sub>Filter gudang dan produk lain: 4 dari 6 produk perlu restock</sub></td>
+    <td width="50%"><img src="hover-tooltip.png" alt="Hover tooltip"/><br/><sub>Hover tooltip pada line chart, lengkap dengan garis batas minimum</sub></td>
   </tr>
 </table>
 
